@@ -4,99 +4,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Projects by Bao Nguyen, .NET full-stack developer</title>
+    <meta name="description" content="Job recruitment platform and pet shop management system built with .NET.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navbar -->
-    <header id="navbar"></header>
+    <header class="site-header">
+        <nav class="wrap navbar" aria-label="Main">
+            <a class="logo" href="index.html">Bảo Nguyên</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="myproject.html" aria-current="page">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="connect.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <script>
-        fetch("navbar.html")
-            .then(res => res.text())
-            .then(data => {
-                document.getElementById("navbar").innerHTML = data;
-            });
-    </script>
+    <main>
+        <section class="wrap section">
+            <h1>Projects</h1>
+            <p class="lead">Systems I built while studying, all with .NET at the core.</p>
 
-
-    <section class="projects">
-
-        <h1>My Projects</h1>
-        <p class="subtitle">
-            Below are some personal projects I have developed during my learning journey and skill development.
-            These projects demonstrate my experience in building web applications, mobile applications, designing backend systems,
-            and developing software using modern technologies.
-        </p>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-
-                <a href="https://www.youtube.com/watch?v=pUwmorkHOvA" target="_blank">
-                    <img src="https://img.youtube.com/vi/pUwmorkHOvA/maxresdefault.jpg" class="project-img">
+            <article class="project">
+                <a class="shot" href="https://www.youtube.com/watch?v=pUwmorkHOvA">
+                    <img src="https://img.youtube.com/vi/pUwmorkHOvA/maxres1.jpg" alt="Watch the demo: home page of the job recruitment website">
                 </a>
-
-                <div class="project-video">
-                    <iframe src="https://www.youtube.com/embed/pUwmorkHOvA?autoplay=1&mute=1&controls=0" frameborder="0"
-                        allow="autoplay" allowfullscreen>
-                    </iframe>
+                <div>
+                    <h2>Job recruitment website</h2>
+                    <p>Connects job seekers with employers, with separate areas for admins, employers and candidates.</p>
+                    <ul>
+                        <li>Role-based access with ASP.NET Core Identity, JWT and Google sign-in</li>
+                        <li>Data access with EF Core, LINQ and the Repository pattern</li>
+                        <li>RESTful APIs shared with the mobile app</li>
+                        <li>AI chatbot that evaluates how well a candidate matches a job</li>
+                    </ul>
+                    <dl class="stack"><div><dt>Backend</dt><dd><ul><li>C#</li><li>.NET 8</li><li>ASP.NET Core MVC</li><li>ASP.NET Core Web API</li><li>EF Core 8</li><li>LINQ</li></ul></dd></div><div><dt>Database</dt><dd><ul><li>SQL Server</li></ul></dd></div><div><dt>Sign-in</dt><dd><ul><li>ASP.NET Core Identity</li><li>JWT</li><li>Google OAuth</li></ul></dd></div><div><dt>Frontend</dt><dd><ul><li>Razor Views</li><li>Bootstrap</li><li>jQuery</li></ul></dd></div><div><dt>Other</dt><dd><ul><li>Gemini API</li><li>Swagger</li></ul></dd></div></dl>
+                    <div class="actions">
+                        <a href="https://www.youtube.com/watch?v=pUwmorkHOvA" class="btn">Watch demo</a>
+                        <a href="https://github.com/baonguyn123/web-tim-viec-lam" class="btn btn-plain">View code</a>
+                    </div>
                 </div>
+            </article>
 
-                <div class="project-content">
-
-                    <h3 class="project-title">Web Jobs</h3>
-
-                    <p class="project-desc">
-                        This website was built to provide a platform that connects job seekers with employers.
-                        It is developed using ASP.NET Core MVC combined with SQL Server for efficient data management,
-                        helping users easily search for suitable jobs or post recruitment listings.
-                    </p>
-
-                    <a href="https://github.com/baonguyn123/web-tim-viec-lam.git" target="_blank" class="project-btn">
-                        Code
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="project-card">
-
-                <a href="https://www.youtube.com/watch?v=ou1Hz_AnK4w" target="_blank">
-                    <img src="https://img.youtube.com/vi/ou1Hz_AnK4w/maxresdefault.jpg" class="project-img">
+            <article class="project">
+                <a class="shot" href="https://www.youtube.com/watch?v=ou1Hz_AnK4w">
+                    <img src="https://img.youtube.com/vi/ou1Hz_AnK4w/maxresdefault.jpg" alt="Watch the demo: company page of the job recruitment app">
                 </a>
-
-                <div class="project-video">
-                    <iframe src="https://www.youtube.com/embed/ou1Hz_AnK4w?autoplay=1&mute=1&controls=0" frameborder="0"
-                        allow="autoplay" allowfullscreen>
-                    </iframe>
+                <div>
+                    <h2>Job recruitment mobile app</h2>
+                    <p>The phone version of the same platform, for searching and applying for jobs.</p>
+                    <ul>
+                        <li>Job listing, job details and search screens</li>
+                        <li>Company pages with a location map</li>
+                        <li>Connected to the ASP.NET Core API, with JWT sign-in</li>
+                    </ul>
+                    <dl class="stack"><div><dt>Mobile</dt><dd><ul><li>Flutter</li><li>Dart</li><li>GetX</li></ul></dd></div><div><dt>API</dt><dd><ul><li>REST API</li><li>JWT</li></ul></dd></div><div><dt>Maps</dt><dd><ul><li>flutter_map</li><li>Geolocator</li></ul></dd></div></dl>
+                    <div class="actions">
+                        <a href="https://www.youtube.com/watch?v=ou1Hz_AnK4w" class="btn">Watch demo</a>
+                        <a href="https://github.com/baonguyn123/APP-TIM-VIEC-LAM" class="btn btn-plain">View code</a>
+                    </div>
                 </div>
+            </article>
 
-                <div class="project-content">
-
-                    <h3 class="project-title">App Jobs</h3>
-
-                    <p class="project-desc">
-                        The App Jobs project is developed based on the Web Jobs system, aiming to provide a mobile
-                        platform connecting job seekers and employers. The application is built using Flutter,
-                        integrated with SQL Server and APIs for efficient data handling, allowing users to search
-                        for jobs or post job listings conveniently.
-                    </p>
-
-                    <a href="https://github.com/baonguyn123/APP-TIM-VIEC-LAM.git" target="_blank" class="project-btn">
-                        Code
-                    </a>
-
+            <article class="project">
+                <div>
+                    <h2>Pet shop management system</h2>
+                    <p>A Windows desktop app for running a pet shop, from the counter to the monthly numbers.</p>
+                    
+                    <div class="actions">
+                        <a href="https://github.com/baonguyn123/QLTC_123" class="btn btn-plain">View code</a>
+                    </div>
                 </div>
+                <ul class="last">
+                    <li>Sell products and print bills</li>
+                    <li>Take in pets for boarding, with the price worked out from the dates</li>
+                    <li>Add, edit, delete and search products, pets and employees</li>
+                    <li>Filter paid bills by date to see revenue</li>
+                </ul>
+                <div class="wide"><dl class="stack"><div><dt>Desktop</dt><dd><ul><li>C#</li><li>.NET Framework 4.7.2</li><li>Windows Forms</li></ul></dd></div><div><dt>Data</dt><dd><ul><li>Entity Framework 6</li><li>LINQ</li><li>SQL Server</li></ul></dd></div></dl></div>
+            </article>
+        </section>
+    </main>
 
-            </div>
-
+    <footer class="site-footer">
+        <div class="wrap footer-row">
+            <p><a href="mailto:baonguyen08012004@gmail.com">baonguyen08012004@gmail.com</a></p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/baonguyn123">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/nguy%C3%AAn-tr%E1%BB%8Bnh-73a5a13b7/">LinkedIn</a></li>
+                <li><a href="Bao_Nguyen_NET_Developer_CV.pdf" download>Download CV</a></li>
+            </ul>
         </div>
-
-    </section>
+    </footer>
 
 </body>
 

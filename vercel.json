@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/remuse.html", "destination": "/resume.html", "permanent": true }
+  ]
+}

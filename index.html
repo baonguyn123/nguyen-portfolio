@@ -4,70 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Bao Nguyen, .NET full-stack developer</title>
+    <meta name="description" content="Trinh Nguyen Bao Nguyen, full-stack developer working with C#, ASP.NET Core, PostgreSQL and React.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navbar -->
-    <header id="navbar"></header>
-    <script>
-        fetch("navbar.html")
-            .then(res => res.text())
-            .then(data => {
-                document.getElementById("navbar").innerHTML = data;
-            });
-    </script>
+    <header class="site-header">
+        <nav class="wrap navbar" aria-label="Main">
+            <a class="logo" href="index.html">Bảo Nguyên</a>
+            <ul class="menu">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="myproject.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="connect.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- About Section -->
-    <section class="about">
-        <div class="about-left-border">
-            <div class="about-left">
+    <main>
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <h1>I build software for appraising property.</h1>
+                    <p class="lead">
+                        I'm Trinh Nguyen Bao Nguyen, a full-stack developer at LIVIO who leans toward the backend.
+                        I work mainly with C#, ASP.NET Core and PostgreSQL, and with React on the frontend.
+                    </p>
+                    <div class="actions">
+                        <a href="myproject.html" class="btn">View projects</a>
+                        <a href="Bao_Nguyen_NET_Developer_CV.pdf" class="btn btn-plain" download>Download CV</a>
+                    </div>
+                </div>
 
-                <h1>Hello!</h1>
-
-                <p>
-                    My name is <strong>Trinh Nguyen Bao Nguyen</strong>, an Information Technology student majoring in
-                    <strong>Software Engineering</strong> with a strong passion for building modern web applications and
-                    software systems.
-                </p>
-
-
-                <p>
-                    I have experience working with technologies such as <span class="highlight">Node.js, Express,
-                        MongoDB</span>
-                    and developing backend systems following the <span class="highlight">RESTful API</span>.
-                </p>
-
-                <p>
-                    I have completed several <span class="highlight">real-world projects</span> such as an e-commerce
-                    system,
-                    a job search website, and fullstack web and to enhance my programming skills
-                    as well as problem-solving abilities.
-                </p>
-
-                <p>
-                    Currently, I am <strong>seeking internship or job opportunities</strong> in software development
-                    to gain more experience and contribute to valuable technology products.
-                </p>
-
+                <figure class="map">
+                    <svg id="parcels" viewBox="0 0 560 460" role="img" aria-label="Map of land parcels around a selected property"></svg>
+                    <figcaption>
+                        <label for="radius">Search radius: <output id="radius-value" for="radius">110 m</output></label>
+                        <input type="range" id="radius" min="40" max="220" step="5" value="110">
+                        <p><strong id="count">0</strong> parcels nearby. Drag the slider, or click another parcel to search from there.</p>
+                    </figcaption>
+                </figure>
             </div>
-        </div>
+        </section>
 
-        <div class="about-right">
-            <img src="profile.png" alt="profile">
-        </div>
+        <section class="wrap section split">
+            <div>
+                <h2>What I do at LIVIO</h2>
+                <p class="muted">Full-stack developer since April 2026, working on LIVIO VALUER, a real estate appraisal management system.</p>
+            </div>
+            <dl class="work">
+                <div><dt>Location search</dt><dd>Vietnamese address search and radius-based filtering. The map above is a small demo of the idea, with made-up parcels.</dd></div>
+                <div><dt>APIs and data</dt><dd>RESTful APIs with ASP.NET Core and EF Core, plus a module that crawls property data.</dd></div>
+                <div><dt>Notifications and documents</dt><dd>Real-time SignalR alerts, email delivery, and generated Word and PDF files.</dd></div>
+                <div><dt>Hard bugs</dt><dd>EF Core concurrency conflicts, React race conditions and data issues.</dd></div>
+            </dl>
+        </section>
 
-    </section>
-    <footer class="footer">
-        <p>
-            Contact me at
-            <a href="mailto:baonguyen08012004@gmail.com">baonguyen08012004@gmail.com</a>
-            or via the <a href="connect.html">contact page</a>.
-        </p>
+        <section class="band">
+            <div class="wrap section about">
+                <img src="profile.png" alt="Portrait of Trinh Nguyen Bao Nguyen" width="267" height="274">
+                <div>
+                    <h2>About me</h2>
+                    <p>
+                        I live in Bien Hoa, Dong Nai, and I'm finishing an engineer's degree in Software Engineering at HUTECH.
+                        My main university project was a job recruitment platform: an ASP.NET Core MVC website and a Flutter app
+                        that share the same API.
+                    </p>
+                    <p><a href="resume.html">Read my resume</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-row">
+            <p><a href="mailto:baonguyen08012004@gmail.com">baonguyen08012004@gmail.com</a></p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/baonguyn123">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/nguy%C3%AAn-tr%E1%BB%8Bnh-73a5a13b7/">LinkedIn</a></li>
+                <li><a href="Bao_Nguyen_NET_Developer_CV.pdf" download>Download CV</a></li>
+            </ul>
+        </div>
     </footer>
 
+    <script src="map.js"></script>
 
 </body>
 
